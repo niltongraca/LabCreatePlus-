@@ -1,0 +1,8 @@
+{
+  "name": "LabCreatePlus+ | Neural Design Hub",
+  "description": "Uma plataforma de elite superior ao Pixelcut, com foco em geração de capas editoriais, identidades visuais inteligentes e ferramentas de design paramétrico via Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
